@@ -4,3 +4,4 @@ Data Model
 Standard Objects : Contact.
 Custom Objects : CarType, Car, Booking, Location  
 
+https://github.com/carlines1979/Project-2/blob/master/ERD%20-%20Project%202.png[ERD]
