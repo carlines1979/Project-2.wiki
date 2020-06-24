@@ -1,0 +1,6 @@
+Project 2 - Community with Aura Components.
+
+Data Model
+Standard Objects : Contact.
+Custom Objects : CarType, Car, Booking, Location  
+
