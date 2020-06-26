@@ -10,6 +10,6 @@
 > General component for retrieving the values of any picklist.
 > Child in MakeInfo and bookingForm components. 
 ### MakeInfo.
-> Select a brand to retrieve National Highway Traffic Safety Administration (NHTSA) information from RESTful API.
+> Select a brand to retrieve National Highway Traffic Safety Administration (NHTSA) information from RESTful API using brands in the db.
 ### DisplayMakeInfo. 
 > Child of Makeinfo. Display the info retrieved from the NHTSA Web service.
