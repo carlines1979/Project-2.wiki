@@ -1,4 +1,4 @@
-BookingController : 
+### BookingController : 
 > getBooking() : List of past bookings of the logged user
 > saveBooking() : Create a new booking for the user.
 
