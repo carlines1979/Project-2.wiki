@@ -10,3 +10,6 @@ CarTypeController:
 
 pickListController:
 > getPickListValues: Generic method for retrieving the values of any picklist of any Sobject
+
+RentalCallouts:
+> makeGetCallout: Call to NHTSA.gov REST WebService.
