@@ -2,14 +2,14 @@
 > getBooking() : List of past bookings of the logged user
 > saveBooking() : Create a new booking for the user.
 
-CarController:
+### CarController:
 > getCars : Get all the cars of the company ordered by make, model, year
 
-CarTypeController:
+### CarTypeController:
 > getTypes: Get all the car types to make a list of prices.
 
-pickListController:
+### pickListController:
 > getPickListValues: Generic method for retrieving the values of any picklist of any Sobject
 
-RentalCallouts:
+### RentalCallouts:
 > makeGetCallout: Call to NHTSA.gov REST WebService.
